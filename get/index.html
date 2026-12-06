@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Chess Crush</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+  <script src="/config.js"></script>
+  <script>
+    // Sends each phone to its store; everyone else to the landing page.
+    (function () {
+      var cc = window.CC || {};
+      var ua = navigator.userAgent || "";
+      var ios = /iPhone|iPad|iPod/.test(ua) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var android = /Android/i.test(ua);
+      if (android && cc.playUrl) location.replace(cc.playUrl);
+      else if (ios && cc.appStoreUrl) location.replace(cc.appStoreUrl);
+      else location.replace("/#download");
+    })();
+  </script>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #b15cff; color: #fff;
+           display: grid; place-items: center; min-height: 100vh; margin: 0; text-align: center; }
+    a { color: #fff; }
+  </style>
+</head>
+<body>
+  <p>Opening the store… <br><a href="/#download">Tap here if nothing happens</a></p>
+</body>
+</html>
