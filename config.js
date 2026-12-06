@@ -11,7 +11,7 @@ window.CC = {
     "&referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding",
 
   // Your existing GitHub Pages privacy policy.
-  privacyUrl: "PRIVACY_POLICY_URL",
+  privacyUrl: "https://deepfreelance222.github.io/privacy-policy",
 
   supportEmail: "chess.crush.puzzles@gmail.com",
 };

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://chesscrush-site-pati.vercel.app/sitemap.xml
