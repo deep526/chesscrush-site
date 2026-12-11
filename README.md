@@ -9,5 +9,4 @@ Static site (no build step) deployed on Vercel.
 
 Preview locally: `python3 -m http.server 8000`, then open http://localhost:8000.
 
-When Apple approves the app, paste its App Store link into `config.js` (`appStoreUrl`)
-and push. The "Coming soon" labels disappear and `/get` starts sending iPhones to the App Store.
+Both stores are live: `/get` sends iPhones to the App Store and Android phones to Google Play.

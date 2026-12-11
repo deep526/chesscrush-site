@@ -1,8 +1,8 @@
 // The only file to edit when links change.
 window.CC = {
-  // Paste the App Store link once Apple approves the app, e.g.
-  // "https://apps.apple.com/app/id1234567890". Empty = "Coming soon".
-  appStoreUrl: "",
+  // App Store listing (no country code, so each visitor gets their own store).
+  // Empty = "Coming soon".
+  appStoreUrl: "https://apps.apple.com/app/chess-crush-puzzle-quest/id6842280556",
 
   // Google Play listing. The referrer shows up in Play Console's
   // acquisition reports as traffic from this website.
