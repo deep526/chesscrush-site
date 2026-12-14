@@ -50,6 +50,34 @@
     }
   });
 
+  // Hero only: a tapping hand on the visitor's own store badge, so it is
+  // obvious that the badge is the thing to tap.
+  if (phone) {
+    var heroBox = document.querySelector(".hero [data-stores]");
+    var target = heroBox && heroBox.querySelector("a.badge.primary");
+    if (target) {
+      target.classList.add("tap-hint");
+      var hint = document.createElement("span");
+      hint.className = "tap-anim";
+      hint.setAttribute("aria-hidden", "true");
+      hint.innerHTML =
+        '<span class="tap-ring"></span>' +
+        '<svg class="tap-hand" viewBox="0 0 24 24" width="52" height="52">' +
+        '<path d="M18.84 15.87l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6c0-.83-.67-1.5-1.5-1.5S10 6.67 10 7.5v10.74l-3.43-.72c-.08-.01-.15-.03-.24-.03-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/>' +
+        "</svg>";
+      target.appendChild(hint);
+    }
+  }
+
+  // Top-right button: straight to this phone's store; computers still
+  // scroll down to the QR code and both badges.
+  var navCta = document.querySelector(".nav-cta");
+  if (navCta) {
+    if (android && cc.playUrl) navCta.href = cc.playUrl;
+    else if (ios && appStoreLive) navCta.href = cc.appStoreUrl;
+    if (navCta.getAttribute("href") !== "#download") navCta.rel = "noopener";
+  }
+
   // "Coming soon" notes disappear once the App Store link is set.
   if (appStoreLive) {
     document.querySelectorAll("[data-ios-soon]").forEach(function (el) {
